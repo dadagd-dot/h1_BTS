@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BENEATH THE SURFACE | Mermaid Hunter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Canvas for some cool particle effects (bubbles) -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">BENEATH THE SURFACE</div>
+        <nav>
+            <a href="#home">The Game</a>
+            <a href="#features">Features</a>
+            <a href="#trailer">Trailer</a>
+        </nav>
+        <a href="#trailer" class="btn-primary">Pre-Order</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('assets/underwater_hero_bg_1777451683056.png');"></div>
+        <div class="hero-content">
+            <h2 class="subtitle">MERMAID HUNTER</h2>
+            <h1 class="title">HUNT OR BE<br>HUNTED</h1>
+            <p class="tagline">The depths hide more than just darkness. Gear up and survive the abyss.</p>
+            <div class="hero-actions">
+                <a href="#trailer" class="btn-play">
+                    <span class="play-icon">▶</span>
+                    <span>WATCH TRAILER</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bento Features Section -->
+    <section class="bento-section" id="features">
+        <div class="container">
+            <div class="bento-grid">
+                
+                <!-- Card 1 -->
+                <div class="bento-card card-hunt reveal">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                    </div>
+                    <h3>HUNT</h3>
+                    <p>Track your prey in the darkest trenches.</p>
+                </div>
+
+                <!-- Card 2 (Large with Submarine Image) -->
+                <div class="bento-card bento-large card-upgrade reveal" style="background-image: url('assets/yellow_submarine_1777451697235.png');">
+                    <div class="card-overlay">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                        </div>
+                        <h3>UPGRADE</h3>
+                        <p>Power your arsenal to match the evolving threats.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bento-card card-explore reveal">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                    </div>
+                    <h3>EXPLORE</h3>
+                    <p>The unknown mysteries of the ocean floor.</p>
+                </div>
+
+                <!-- Card 4 (Large with Mermaid Image) -->
+                <div class="bento-card bento-large card-survive reveal" style="background-image: url('assets/creepy_mermaid_1777451715560.png');">
+                    <div class="card-overlay">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3>SURVIVE</h3>
+                        <p>The depths and the terrifying creatures within.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Trailer Section -->
+    <section class="trailer-section" id="trailer">
+        <div class="trailer-container reveal">
+            <div class="trailer-bg" style="background-image: url('assets/underwater_hero_bg_1777451683056.png');"></div>
+            <div class="trailer-overlay">
+                <button class="massive-play-btn">
+                    ▶
+                </button>
+                <h2>OFFICIAL GAMEPLAY TRAILER</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h2 class="coming-soon">COMING SOON</h2>
+            <div class="platforms">
+                <span class="platform">STEAM</span>
+                <span class="platform">UNREAL ENGINE</span>
+            </div>
+            <div class="h1-games">
+                <span class="h-logo">H</span>
+                <span class="brand-text">H1 GAMES</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
